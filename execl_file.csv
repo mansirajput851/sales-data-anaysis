@@ -1,0 +1,69 @@
+Order ID,Order Date,Customer Name,Region,Category,Sales,Profit
+CA-2012-124891,31-07-2012,Rick Hansen,East,Technology,2309.65,762.1845
+IN-2013-77878,05-02-2013,Justin Ritter,Oceania,Furniture,3709.395,-288.765
+IN-2013-71249,17-10-2013,Craig Reiter,Oceania,Technology,5175.171,919.971
+ES-2013-1579342,28-01-2013,Katherine Murray,Central,Technology,2892.51,-96.54
+SG-2013-4320,05-11-2013,Rick Hansen,Africa,Technology,2832.96,311.52
+IN-2013-42360,28-06-2013,Jim Mitchum,Oceania,Technology,2862.675,763.275
+IN-2011-81826,07-11-2011,Toby Swindell,Oceania,Furniture,1822.08,564.84
+IN-2012-86369,14-04-2012,Mick Brown,Oceania,Furniture,5244.84,996.48
+CA-2014-135909,14-10-2014,Jane Waco,West,Office Supplies,5083.96,1906.485
+CA-2012-116638,28-01-2012,Joseph Holt,South,Furniture,4297.644,-1862.3124
+CA-2011-102988,05-04-2011,Greg Maxwell,South,Office Supplies,4164.05,83.281
+ID-2012-28402,19-04-2012,Anthony Jacobs,Central Asia,Furniture,4626.15,647.55
+SA-2011-1830,27-12-2011,Magdelene Morse,EMEA,Technology,2616.96,1151.4
+MX-2012-130015,13-11-2012,Vicky Freymann,South,Furniture,2221.8,622.02
+IN-2013-73951,06-06-2013,Peter Fuller,North Asia,Office Supplies,3701.52,1036.08
+ES-2014-5099955,31-07-2014,Ben Peterman,Central,Office Supplies,1869.588,186.948
+CA-2014-143567,03-11-2014,Thomas Boland,South,Technology,2249.91,517.4793
+ES-2014-1651774,08-09-2014,Patrick Jones,South,Office Supplies,7958.58,3979.08
+IN-2014-11763,31-01-2014,Jim Sink,Oceania,Technology,2565.594,28.404
+TZ-2014-8190,05-12-2014,Ritsa Hightower,Africa,Office Supplies,3409.74,818.28
+PL-2012-7820,08-08-2012,Ann Blume,EMEA,Furniture,1977.72,276.84
+CA-2011-154627,29-10-2011,Sue Ann Reed,Central,Technology,2735.952,341.994
+IN-2011-44803,02-05-2011,Jason Klamczynski,North Asia,Furniture,2754,358.02
+ES-2013-2860574,27-02-2013,Laurel Beltran,North,Office Supplies,5273.7,1898.4
+US-2014-133193,31-07-2014,Naresj Patel,North,Technology,1713.84,445.52
+MX-2014-165309,05-09-2014,Valerie Dominguez,Central,Furniture,2106.496,526.496
+IN-2011-10286,17-12-2011,Phillip Breyer,North Asia,Furniture,1715.16,720.36
+ES-2011-4699764,14-03-2011,Eugene Barchas,Central,Office Supplies,3069.738,1364.238
+CA-2013-159016,11-03-2013,Karen Ferguson,West,Technology,4158.912,363.9048
+IN-2012-44810,25-02-2012,Benjamin Patterson,Central Asia,Furniture,1878.72,582.36
+US-2011-128776,28-12-2011,Rick Reed,Caribbean,Technology,1696.64,-148.46
+ES-2012-5870268,17-07-2012,Bill Shonely,Central,Technology,2402.865,763.155
+CA-2012-139731,15-10-2012,Joel Eaton,Central,Furniture,2453.43,-350.49
+IN-2011-28087,03-11-2011,Dave Poirier,Oceania,Office Supplies,2526.93,561.48
+CA-2011-168494,12-12-2011,Nora Preis,West,Furniture,3610.848,135.4068
+CG-2011-8610,14-09-2011,Aaron Hawkins,Africa,Technology,3817.26,1068.66
+CA-2011-160766,14-09-2011,Darrin Martin,East,Technology,2799.96,1371.9804
+US-2014-168116,05-11-2014,Grant Thornton,South,Technology,7999.98,-3839.9904
+ES-2014-2637201,14-01-2014,Patrick O'Donnell,North,Technology,4141.02,1697.67
+IN-2011-61302,10-01-2011,Dan Lawera,Oceania,Technology,2875.095,511.095
+ID-2013-63976,22-08-2013,Joy Bell-,Southeast Asia,Technology,3200.5962,-77.2038
+IN-2014-37320,11-11-2014,Barry Franz,Central Asia,Technology,4518.78,632.52
+IN-2014-76016,26-09-2014,Vivek Grady,Central Asia,Furniture,5667.87,2097.03
+ES-2012-5877219,13-12-2012,Greg Tran,North,Technology,5785.02,404.73
+IT-2011-3183678,23-09-2011,Zuschuss Carroll,Central,Office Supplies,3018.624,377.244
+CA-2011-116904,23-09-2011,Sanjit Chand,Central,Office Supplies,9449.95,4630.4755
+IT-2013-3085011,08-03-2013,Ellis Ballard,Central,Furniture,2092.5,720.75
+IN-2014-50473,28-08-2014,Arthur Prichep,North Asia,Furniture,2761.2,110.34
+IN-2014-35983,01-05-2014,Scott Williamson,Central Asia,Technology,2174.13,500.01
+MX-2014-126984,18-12-2014,John Huston,South,Furniture,3473.14,868.12
+US-2012-163825,16-06-2012,Lena Creighton,East,Office Supplies,3050.376,1143.891
+IR-2014-8540,18-09-2014,Trudy Glocke,EMEA,Technology,2108.64,527.04
+US-2014-135013,25-07-2014,Harold Ryan,West,Technology,2399.96,839.986
+MZ-2013-3690,18-12-2013,Deirdre Greer,Africa,Technology,2582.16,593.88
+IN-2012-66342,30-05-2012,Sheri Gordon,Central Asia,Technology,1526.52,732.72
+CA-2012-111829,19-03-2012,Fred Hopkins,West,Technology,3149.93,1480.4671
+IN-2012-48240,25-05-2012,Guy Phonely,Central Asia,Furniture,1745.34,226.86
+IN-2014-61792,05-08-2014,Mitch Webber,Oceania,Office Supplies,4191.507,1164.267
+CA-2014-129021,24-08-2014,Patrick O'Brill,South,Technology,4367.896,327.5922
+IN-2014-75470,11-03-2014,Chuck Sachs,Central Asia,Furniture,3063.27,581.91
+CA-2012-114811,08-11-2012,Keith Dawkins,East,Technology,4643.8,2229.024
+ES-2014-4673578,11-08-2014,Michael Stewart,Central,Technology,4473,313.11
+IT-2013-3376681,31-08-2013,Kimberly Carter,Central,Technology,1502.01,225.18
+IN-2014-66615,18-01-2014,Denny Blanton,North Asia,Furniture,5049,656.37
+CA-2013-143805,02-12-2013,Jonathan Doherty,South,Office Supplies,2104.55,694.5015
+IT-2014-4540740,07-12-2014,Dave Kipp,South,Furniture,2188.05,1050.15
+IN-2014-11231,16-12-2014,Cari Sayre,Central Asia,Furniture,1920.36,652.92
+MX-2014-154907,20-11-2014,Evan Minnotte,North,Technology,1704,119.28
